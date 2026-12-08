@@ -279,7 +279,9 @@ async function main() {
   const activeStoreConfig = {
     sid: storeConfig.sid || user?.primaryStoreId || user?.storeId || '',
     pid: storeConfig.pid || user?.primaryStoreId || storeConfig.sid || '',
-    secid: storeConfig.secid || user?.secondaryStoreId || ''
+    secid: storeConfig.secid || user?.secondaryStoreId || '',
+    label: storeConfig.label,
+    cacheSuffix: storeConfig.cacheSuffix
   };
   const userDiscounts = user?.workerDiscounts || {};
 
